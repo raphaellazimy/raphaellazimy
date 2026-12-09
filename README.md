@@ -35,9 +35,6 @@ raphael = {
     <a href="https://linkedin.com/in/raphaellazimy">
         <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
-    <a href="https://raphaellazimy.netlify.app">
-        <img src="https://img.shields.io/badge/Website-003262?style=for-the-badge&logo=netlify&logoColor=FDB515" alt="Website"/>
-    </a>
 </div>
 
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0:3B7EA1,100:003262&height=120&section=footer" alt="footer"/>
