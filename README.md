@@ -7,18 +7,17 @@
 </h1>
 
 <a href="https://git.io/typing-svg" target="_blank">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=20&duration=4000&pause=1500&color=58A6FF&width=720&height=35&lines=Aspiring+Data+Analyst+%7C+Passionate+about+data-driven+decision+making" alt="Aspiring Data Analyst | Passionate about data-driven decision making" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=20&duration=4000&pause=1500&color=58A6FF&width=720&height=35&lines=Future+Data+Analyst+%7C+Turning+data+into+decisions" alt="Future Data Analyst | Turning data into decisions" />
 </a>
 
-[![Albert School × Mines Paris – PSL](https://img.shields.io/badge/🎓_Albert_School_×_Mines_Paris_–_PSL-B.Sc._Data_%26_Business_·_2024–2028-1F222E?style=for-the-badge&labelColor=1F222E&color=0E75B6)](https://www.albertschool.com)
+[![Mines Paris – PSL × Albert School](https://img.shields.io/badge/🎓_Mines_Paris_–_PSL_×_Albert_School-B.Sc._Data_%26_Business_·_2024–2028-1F222E?style=for-the-badge&labelColor=1F222E&color=0E75B6)](https://www.albertschool.com)
 [![UC Berkeley](https://img.shields.io/badge/🐻_UC_Berkeley-Exchange_Student_·_2025–2026-1F222E?style=for-the-badge&labelColor=1F222E&color=003262)](https://www.berkeley.edu)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Raphael_Lazimy-1F222E?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1F222E&color=0A66C2)](https://linkedin.com/in/raphaellazimy)
 
 <br>
 
 # 👋 Hi there
 
-My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at Albert School and Mines Paris – PSL.
+My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at Mines Paris – PSL and Albert School.
 
 🌱 I'm new to GitHub: this is where I'm starting to share my projects, so expect more repositories soon!
 
@@ -57,6 +56,22 @@ My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at
 <p align="center">
   <a href="https://github.com/raphaellazimy?tab=repositories"><img alt="All Repositories" title="All Repositories" src="https://custom-icon-badges.demolab.com/badge/-Click%20Here%20For%20All%20My%20Repos-1F222E?style=for-the-badge&logoColor=white&logo=repo"/></a>
 </p>
+
+### 🤝 Connect with me!
+<div>
+    <a href="https://www.linkedin.com/in/raphaellazimy/">
+        <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" height="40"/>
+    </a>
+    <a href="https://www.instagram.com/raph.lazimy/">
+        <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" width="40" height="40"/>
+    </a>
+    <a href="mailto:raphael.lazimy14@gmail.com">
+        <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="40" height="40"/>
+    </a>
+</div>
+
+> [!TIP]
+> Looking for a data internship? Feel free to reach out on LinkedIn or by email!
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raphaellazimy/raphaellazimy/output/github-snake-dark.svg" />
