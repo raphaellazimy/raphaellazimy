@@ -10,9 +10,9 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=20&duration=4000&pause=1500&color=58A6FF&width=720&height=35&lines=Aspiring+Data+Analyst+%7C+Passionate+about+data-driven+decision+making" alt="Aspiring Data Analyst | Passionate about data-driven decision making" />
 </a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Raphael-informational?style=flat-square&logo=linkedin&logoColor=white&color=0A66C2)](https://linkedin.com/in/raphaellazimy)
-[![Albert School](https://img.shields.io/badge/Albert_School_×_Mines_Paris-Data_%26_Business-informational?style=flat-square&color=1F222E)](https://www.albertschool.com)
-[![UC Berkeley](https://img.shields.io/badge/UC_Berkeley-Exchange_2025--26-informational?style=flat-square&color=003262&labelColor=FDB515)](https://www.berkeley.edu)
+[![Albert School × Mines Paris – PSL](https://img.shields.io/badge/🎓_Albert_School_×_Mines_Paris_–_PSL-B.Sc._Data_%26_Business_·_2024–2028-1F222E?style=for-the-badge&labelColor=1F222E&color=0E75B6)](https://www.albertschool.com)
+[![UC Berkeley](https://img.shields.io/badge/🐻_UC_Berkeley-Exchange_Student_·_2025–2026-1F222E?style=for-the-badge&labelColor=1F222E&color=003262)](https://www.berkeley.edu)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Raphael_Lazimy-1F222E?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1F222E&color=0A66C2)](https://linkedin.com/in/raphaellazimy)
 
 <br>
 
