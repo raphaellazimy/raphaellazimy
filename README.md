@@ -74,5 +74,6 @@ My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at
     </a>
 </div>
 
-> [!TIP]
-> Looking for a data internship? Feel free to reach out on LinkedIn or by email!
+### 💼 Employer?
+> [!IMPORTANT]
+> I'm looking for a **Spring or Summer 2027 internship** in data or AI. <a href="https://github.com/raphaellazimy/raphaellazimy/raw/main/assets/Raphael_Lazimy_Resume.pdf">Download my resume</a>
