@@ -16,11 +16,9 @@
 
 My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at Albert School and Mines Paris – PSL, where I ranked 1st of 35 in mathematics.
 
-In 2025–26 I was an exchange student at UC Berkeley 🇺🇸, taking Linear Algebra, Real Analysis, Complex Analysis, Artificial Intelligence (CS 188) and Data Science (Data C100). CS 188 is the course that got me hooked on AI.
-
 🌱 I'm new to GitHub: this is where I'm starting to share my projects, so expect more repositories soon!
 
-💻 I'm passionate about the world of AI and Data Science, especially search & retrieval, machine learning and algorithms. With my team, I built a RAG archive that answers questions about meeting recordings with citations to the second (2nd of 34 teams), and an assortment-optimization model for Carrefour (1st of 23).
+💻 During my 2025–26 exchange at UC Berkeley 🇺🇸, the Artificial Intelligence course CS 188 made me fall in love with the world of AI and Data Science, especially search & retrieval, machine learning and algorithms. With my team, I built a RAG archive that answers questions about meeting recordings with citations to the second (2nd of 34 teams), and an assortment-optimization model for Carrefour (1st of 23).
 
 🏕️ Outside of school, I am a scout leader with the EEIF, heading the junior branch (ages 7–12)
 
