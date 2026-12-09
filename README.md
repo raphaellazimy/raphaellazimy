@@ -11,8 +11,7 @@
 </a>
 
 <p>
-  <a href="https://www.minesparis.psl.eu"><img src="./assets/mines.svg" alt="Mines Paris – PSL · B.Sc. Data & Business · 2024–2028" height="40"/></a>
-  <a href="https://www.albertschool.com"><img src="./assets/albert.svg" alt="Albert School · B.Sc. Data & Business · 2024–2028" height="40"/></a>
+  <a href="https://www.albertschool.com"><img src="./assets/mines-albert.svg" alt="Mines Paris – PSL × Albert School · B.Sc. Data & Business · 2024–2028" height="40"/></a>
   <a href="https://www.berkeley.edu"><img src="./assets/berkeley.svg" alt="UC Berkeley · Exchange Student · 2025–2026" height="40"/></a>
 </p>
 
@@ -28,7 +27,10 @@ My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at
 
 🎬 Curious what that year looked like? [Watch my Berkeley exchange reel](https://www.instagram.com/reel/Df2lDcao7ZH/)
 
-🔎 I'm especially drawn to search & retrieval, machine learning and algorithms. With my team, I built a RAG archive that answers questions about meeting recordings with citations to the second (2nd of 34 teams), and an assortment-optimization model for Carrefour (1st of 23).
+📊 At Mines Paris – PSL × Albert School, I work on **Business Deep Dives**: real business problems from partner companies, solved with data in a few weeks.
+
+- **Carrefour**: optimizing store assortment with a Python/pandas tool processing 34M rows of sales data (🥇 1st of 23 teams)
+- **Synchrone × Dataiku**: an AI assistant that transcribes and searches recorded meetings; I built the cost model and scaling analysis (🥈 2nd of 34)
 
 🏕️ Outside of school, I am a scout leader with the EEIF, heading the junior branch (ages 7–12)
 
