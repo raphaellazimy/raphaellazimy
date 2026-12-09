@@ -7,11 +7,14 @@
 </h1>
 
 <a href="https://git.io/typing-svg" target="_blank">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=20&duration=4000&pause=1500&color=58A6FF&width=720&height=35&lines=Data+Science+%26+AI+student;Finding+the+signal+in+the+noise;Teaching+machines+to+learn+from+data" alt="Data Science & AI student · Finding the signal in the noise · Teaching machines to learn from data" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=20&duration=4000&pause=1500&color=58A6FF&width=720&height=35&lines=Data+Science+%26+AI+student;Finding+the+signal+in+the+noise" alt="Data Science & AI student · Finding the signal in the noise" />
 </a>
 
-[![Mines Paris – PSL × Albert School](https://img.shields.io/badge/🎓_Mines_Paris_–_PSL_×_Albert_School-B.Sc._Data_%26_Business_·_2024–2028-1F222E?style=for-the-badge&labelColor=1F222E&color=0E75B6)](https://www.albertschool.com)
-[![UC Berkeley](https://img.shields.io/badge/🐻_UC_Berkeley-Exchange_Student_·_2025–2026-1F222E?style=for-the-badge&labelColor=1F222E&color=003262)](https://www.berkeley.edu)
+<p>
+  <a href="https://www.minesparis.psl.eu"><img src="./assets/mines.svg" alt="Mines Paris – PSL · B.Sc. Data & Business · 2024–2028" height="40"/></a>
+  <a href="https://www.albertschool.com"><img src="./assets/albert.svg" alt="Albert School · B.Sc. Data & Business · 2024–2028" height="40"/></a>
+  <a href="https://www.berkeley.edu"><img src="./assets/berkeley.svg" alt="UC Berkeley · Exchange Student · 2025–2026" height="40"/></a>
+</p>
 
 <br>
 
@@ -21,7 +24,11 @@ My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at
 
 🌱 I'm new to GitHub: this is where I'm starting to share my projects, so expect more repositories soon!
 
-💻 During my 2025–26 exchange at UC Berkeley 🇺🇸, the Artificial Intelligence course CS 188 made me fall in love with the world of AI and Data Science, especially search & retrieval, machine learning and algorithms. With my team, I built a RAG archive that answers questions about meeting recordings with citations to the second (2nd of 34 teams), and an assortment-optimization model for Carrefour (1st of 23).
+💻 During my 2025–26 exchange at UC Berkeley 🇺🇸, the Artificial Intelligence course CS 188 made me fall in love with the world of AI and Data Science. Through its Pac-Man projects, I built agents that find their way with A* search, outsmart ghosts with minimax and alpha-beta pruning, learn by trial and error with Q-learning, track invisible ghosts with Bayes nets and particle filtering, and recognize handwritten digits with neural networks.
+
+🎬 Curious what that year looked like? [Watch my Berkeley exchange reel](https://www.instagram.com/reel/Df2lDcao7ZH/)
+
+🔎 I'm especially drawn to search & retrieval, machine learning and algorithms. With my team, I built a RAG archive that answers questions about meeting recordings with citations to the second (2nd of 34 teams), and an assortment-optimization model for Carrefour (1st of 23).
 
 🏕️ Outside of school, I am a scout leader with the EEIF, heading the junior branch (ages 7–12)
 
@@ -62,9 +69,6 @@ My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at
     <a href="https://www.linkedin.com/in/raphaellazimy/">
         <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" height="40"/>
     </a>
-    <a href="https://www.instagram.com/raph.lazimy/">
-        <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" width="40" height="40"/>
-    </a>
     <a href="mailto:raphael.lazimy14@gmail.com">
         <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="40" height="40"/>
     </a>
@@ -72,9 +76,3 @@ My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at
 
 > [!TIP]
 > Looking for a data internship? Feel free to reach out on LinkedIn or by email!
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raphaellazimy/raphaellazimy/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raphaellazimy/raphaellazimy/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/raphaellazimy/raphaellazimy/output/github-snake.svg" style="width: 100%;" />
-</picture>
