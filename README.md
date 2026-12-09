@@ -14,9 +14,9 @@
 
 # 👋 Hi there
 
-My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business (Advanced Mathematics track) at Albert School 🇫🇷 and Mines Paris – PSL, where I ranked 1st of 35 in mathematics.
+My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at Albert School and Mines Paris – PSL, where I ranked 1st of 35 in mathematics.
 
-In 2025–26 I was an exchange student at UC Berkeley 🇺🇸, taking Linear Algebra, Real Analysis, Complex Analysis, Artificial Intelligence (CS 188) and Data Science (Data C100).
+In 2025–26 I was an exchange student at UC Berkeley 🇺🇸, taking Linear Algebra, Real Analysis, Complex Analysis, Artificial Intelligence (CS 188) and Data Science (Data C100). CS 188 is the course that got me hooked on AI.
 
 🌱 I'm new to GitHub: this is where I'm starting to share my projects, so expect more repositories soon!
 
@@ -24,7 +24,7 @@ In 2025–26 I was an exchange student at UC Berkeley 🇺🇸, taking Linear Al
 
 🏕️ Outside of school, I am a scout leader with the EEIF, heading the junior branch (ages 7–12)
 
-🎸 I play guitar (once in front of 7,000+ people at a scout concert), tennis (ranked 15/1) and football
+🎸 I'm passionate about music and play guitar in concerts
 
 ## 🛠️ Tech stack
 
