@@ -14,7 +14,7 @@
 
 # 👋 Hi there
 
-My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at Albert School and Mines Paris – PSL, where I ranked 1st of 35 in mathematics.
+My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at Albert School and Mines Paris – PSL.
 
 🌱 I'm new to GitHub: this is where I'm starting to share my projects, so expect more repositories soon!
 
