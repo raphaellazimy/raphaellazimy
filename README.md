@@ -42,7 +42,7 @@ In 2025–26 I was an exchange student at UC Berkeley 🇺🇸, taking Linear Al
       <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"/>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/msamuel-glitch/Prompt-Engineering-Project">📚 RectoVerso</a></h3>
+      <h3><a href="https://github.com/msamuel-glitch/Recto-verso-project">📚 RectoVerso</a></h3>
       Turns long course PDFs and slides into editable study sheets with flashcards, each section citing its source page.
       <br><br>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
