@@ -7,7 +7,7 @@
 </h1>
 
 <a href="https://git.io/typing-svg" target="_blank">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=20&duration=4000&pause=1500&color=58A6FF&width=720&height=35&lines=Future+Data+Analyst+%7C+Turning+data+into+decisions" alt="Future Data Analyst | Turning data into decisions" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=500&size=20&duration=4000&pause=1500&color=58A6FF&width=720&height=35&lines=Data+Science+%26+AI+student;Finding+the+signal+in+the+noise;Teaching+machines+to+learn+from+data" alt="Data Science & AI student · Finding the signal in the noise · Teaching machines to learn from data" />
 </a>
 
 [![Mines Paris – PSL × Albert School](https://img.shields.io/badge/🎓_Mines_Paris_–_PSL_×_Albert_School-B.Sc._Data_%26_Business_·_2024–2028-1F222E?style=for-the-badge&labelColor=1F222E&color=0E75B6)](https://www.albertschool.com)
