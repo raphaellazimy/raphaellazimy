@@ -26,7 +26,7 @@ My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at
 
 ## 🛠️ Tech stack
 
-[![My Skills](https://skillicons.dev/icons?i=py,sklearn,mysql,fastapi,git,github,react,ts,latex,vscode)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,pytorch,sklearn,mysql,fastapi,git,github,linux,react,ts,latex,vscode)](https://skillicons.dev)
 
 <h2 align="center">👨‍💻 Repositories 👨‍💻</h2>
 
