@@ -1,40 +1,63 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0:003262,100:3B7EA1&height=120&section=header" alt="header"/>
+<p align="right"> <img src="https://komarev.com/ghpvc/?username=raphaellazimy&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p>
 
-<a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Montserrat&weight=500&size=25&duration=4000&pause=600&color=FDB515&width=520&lines=Hi%2C+I'm+Raphael+Lazimy;Data+%26+AI+student;Albert+School+%C3%97+Mines+Paris;Former+exchange+student+at+UC+Berkeley" alt="Hi, I'm Raphael Lazimy"/>
-</a>
+<h1 align="center">
+  <a href="https://git.io/typing-svg" target="_blank">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=35&duration=3000&pause=500&multiline=true&width=650&height=140&lines=%24+whoami;Raphael+Lazimy" alt="$ whoami Raphael Lazimy" />
+  </a>
+</h1>
 
-### About me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Raphael-informational?style=flat-square&logo=linkedin&logoColor=white&color=0A66C2)](https://linkedin.com/in/raphaellazimy)
+[![Albert School](https://img.shields.io/badge/Albert_School_×_Mines_Paris-Data_%26_Business-informational?style=flat-square&color=1F222E)](https://www.albertschool.com)
+[![UC Berkeley](https://img.shields.io/badge/UC_Berkeley-Exchange_2025--26-informational?style=flat-square&color=003262&labelColor=FDB515)](https://www.berkeley.edu)
 
-```python
-raphael = {
-    "studies":  "Data & Business, Advanced Maths track @ Albert School × Mines Paris – PSL",
-    "exchange": "UC Berkeley 2025–26 · Math 110, 104, 185 · CS 188 (AI) · Data C100",
-    "focus":    ["search & retrieval", "machine learning", "algorithms"],
-    "building": "tiny-search, a search engine written from scratch",
-    "offline":  ["scout leader", "guitar", "tennis", "football"],
-    "goal":     "software engineering / data internship",
-}
-```
+<br>
 
-### Main skills
+# 👋 Hi there
+
+My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business (Advanced Mathematics track) at Albert School 🇫🇷 and Mines Paris – PSL, where I ranked 1st of 35 in mathematics.
+
+In 2025–26 I was an exchange student at UC Berkeley 🇺🇸, taking Linear Algebra, Real Analysis, Complex Analysis, Artificial Intelligence (CS 188) and Data Science (Data C100).
+
+🌱 I'm new to GitHub: this is where I'm starting to share my projects, so expect more repositories soon!
+
+💻 I'm passionate about the world of AI and Data Science, especially search & retrieval, machine learning and algorithms. With my team, I built a RAG archive that answers questions about meeting recordings with citations to the second (2nd of 34 teams), and an assortment-optimization model for Carrefour (1st of 23).
+
+🏕️ Outside of school, I am a scout leader with the EEIF, heading the junior branch (ages 7–12)
+
+🎸 I play guitar (once in front of 7,000+ people at a scout concert), tennis (ranked 15/1) and football
+
+## 🛠️ Tech stack
+
 [![My Skills](https://skillicons.dev/icons?i=py,sklearn,mysql,fastapi,git,github,react,ts,latex,vscode)](https://skillicons.dev)
 
-### Learning
-[![Learning](https://skillicons.dev/icons?i=pytorch,docker,gcp)](https://skillicons.dev)
+<h2 align="center">👨‍💻 Repositories 👨‍💻</h2>
 
-### Projects
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/raphaellazimy/tiny-search">🔎 tiny-search</a> 🚧</h3>
+      A search engine built from scratch: tokenizer, inverted index, TF-IDF, BM25 and hybrid search with embeddings.
+      <br><br>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/msamuel-glitch/Prompt-Engineering-Project">📚 RectoVerso</a></h3>
+      Turns long course PDFs and slides into editable study sheets with flashcards, each section citing its source page.
+      <br><br>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+      <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API"/>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+    </td>
+  </tr>
+</table>
 
-| Project | What it does | Stack |
-|---|---|---|
-| **[tiny-search](https://github.com/raphaellazimy/tiny-search)** 🚧 | A search engine built from scratch: tokenizer, inverted index, TF-IDF, BM25, hybrid search | `Python` `pytest` |
-| **[RectoVerso](https://github.com/msamuel-glitch/Prompt-Engineering-Project)** | Turns long course PDFs and slides into editable study sheets with flashcards, each section citing its source page | `Python` `FastAPI` `Claude API` `React` `TypeScript` |
+<p align="center">
+  <a href="https://github.com/raphaellazimy?tab=repositories"><img alt="All Repositories" title="All Repositories" src="https://custom-icon-badges.demolab.com/badge/-Click%20Here%20For%20All%20My%20Repos-1F222E?style=for-the-badge&logoColor=white&logo=repo"/></a>
+</p>
 
-### Connect with me!
-<div>
-    <a href="https://linkedin.com/in/raphaellazimy">
-        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-</div>
-
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=0:3B7EA1,100:003262&height=120&section=footer" alt="footer"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raphaellazimy/raphaellazimy/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raphaellazimy/raphaellazimy/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/raphaellazimy/raphaellazimy/output/github-snake.svg" style="width: 100%;" />
+</picture>
