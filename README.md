@@ -71,8 +71,8 @@ My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at
     <a href="https://www.linkedin.com/in/raphaellazimy/">
         <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" height="40"/>
     </a>
-    <a href="mailto:raphael.lazimy14@gmail.com">
-        <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="40" height="40"/>
+    <a href="mailto:raphael.lazimy@etu.minesparis.psl.eu">
+        <img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="40" height="40"/>
     </a>
 </div>
 
