@@ -78,4 +78,4 @@ My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at
 
 ### 💼 Employer?
 > [!IMPORTANT]
-> I'm looking for a **Spring or Summer 2027 internship** in data or AI. <a href="https://github.com/raphaellazimy/raphaellazimy/raw/main/assets/Raphael_Lazimy_Resume.pdf">Download my resume</a>
+> I'm looking for a **Spring or Summer 2027 internship** in data or AI. <a href="https://github.com/raphaellazimy/raphaellazimy/raw/main/assets/CV.pdf">Download my resume</a>
