@@ -26,7 +26,7 @@ My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at
 
 💻 During my 2025–26 exchange at UC Berkeley 🇺🇸, the Artificial Intelligence course CS 188 made me fall in love with the world of AI and Data Science. Through its Pac-Man projects, I built agents that find their way with A* search, outsmart ghosts with minimax and alpha-beta pruning, learn by trial and error with Q-learning, track invisible ghosts with Bayes nets and particle filtering, and recognize handwritten digits with neural networks.
 
-🎬 Curious what that year looked like? [Watch my Berkeley exchange reel](https://www.linkedin.com/posts/albertschool_studyabroad-gapyear-albertschool-activity-7537082511873732608-wlD7)
+🎬 Curious what that year looked like? [Check it out](https://www.linkedin.com/posts/albertschool_studyabroad-gapyear-albertschool-activity-7537082511873732608-wlD7)
 
 📊 At Mines Paris – PSL × Albert School, I work on **Business Deep Dives**: real business problems from partner companies, solved with data in a few weeks.
 
