@@ -1,9 +1,10 @@
 <p align="right"> <img src="https://komarev.com/ghpvc/?username=raphaellazimy&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p>
 
 <h1 align="center">
-  <a href="https://git.io/typing-svg" target="_blank">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=800&size=35&duration=3000&pause=500&multiline=true&width=650&height=140&lines=%24+whoami;Raphael+Lazimy" alt="$ whoami Raphael Lazimy" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/name-dark.svg">
+    <img src="./assets/name-light.svg" alt="Raphael Lazimy" width="650">
+  </picture>
 </h1>
 
 <a href="https://git.io/typing-svg" target="_blank">
