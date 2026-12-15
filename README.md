@@ -22,7 +22,7 @@
 
 My name is Raphael Lazimy, a student in the joint Bachelor in Data & Business at Mines Paris – PSL and Albert School.
 
-🌱 I'm new to GitHub: this is where I'm starting to share my projects, so expect more repositories soon!
+🌱 I'm new to GitHub! 
 
 💻 During my 2025–26 exchange at UC Berkeley 🇺🇸, the Artificial Intelligence course CS 188 made me fall in love with the world of AI and Data Science. Through its Pac-Man projects, I built agents that find their way with A* search, outsmart ghosts with minimax and alpha-beta pruning, learn by trial and error with Q-learning, track invisible ghosts with Bayes nets and particle filtering, and recognize handwritten digits with neural networks.
 
